@@ -6,7 +6,7 @@ The site includes a short bio, research interests, news, peer-reviewed publicati
 
 ## Update the site
 
-- Edit `_pages/about.md` for the homepage.
+- Edit `_data/newspaper.yml` for the home page (`_pages/about.md` is the classic one at `/classic/`).
 - Add or update publications in `_bibliography/papers.bib`.
-- Add short updates in `_news/`.
+- Add short updates in `_news/`. Give an item a `headline` to show it under "Latest" on the home page.
 - Update links in `_data/socials.yml`.

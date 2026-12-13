@@ -15,10 +15,6 @@ nav_order: 1
 
 <div class="publications">
 
-<h2>First-author preprints &amp; manuscripts</h2>
-
-{% bibliography --query @*[under_review=true]* %}
-
 <h2>First-author publications</h2>
 
 {% bibliography --query @*[first_author=true]* %}

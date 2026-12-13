@@ -73,7 +73,7 @@ nav_order: 2
     <div class="journey-event__card">
       <p class="journey-date">Jan 2023 - Present</p>
       <h2>National University of Singapore</h2>
-      <p class="journey-degree">PhD Candidate in Built Environment</p>
+      <p class="journey-degree">PhD Candidate in Built Environment &middot; oral examination passed in December 2026</p>
       <p class="journey-location">Singapore</p>
       <p>Researching urban ventilation, wind-tunnel-validated CFD, building porosity, and physics-informed AI for healthier cities. Built practical CFD foundations by conducting wind-tunnel experiments, running RANS and LES simulations, and carrying out detailed model validation.</p>
       <p>In the <strong>NUS–Singapore Airlines collaboration</strong>, I compare aircraft-cabin air-terminal designs using CFD and support prototyping and experimental validation. I also develop physics-informed approaches to HVAC diagnostics and building-energy forecasting.</p>
@@ -108,8 +108,8 @@ nav_order: 2
   <article class="journey-mini-card">
     <p class="journey-kicker">TEACHING</p>
     <ul>
-      <li><strong>Aug 2026 - Present</strong> TA, <mark class="journey-highlight journey-highlight--teaching">BPS5234A CFD Applications in the Built Environment</mark>, NUS. Modelling guidance and simulation troubleshooting for graduate students.</li>
-      <li><strong>Jun 2026</strong> TA, <mark class="journey-highlight journey-highlight--teaching">BCA-GMAAP CFD Modelling for Naturally Ventilated Buildings</mark></li>
+      <li><strong>Jun &amp; Nov 2026</strong> TA, <mark class="journey-highlight journey-highlight--teaching">BCA-GMAAP Certification Course on CFD Modelling for Natural Ventilated Buildings</mark>, BCA Academy</li>
+      <li><strong>Aug - Nov 2026</strong> TA, <mark class="journey-highlight journey-highlight--teaching">BPS5234A CFD Applications in the Built Environment</mark>, NUS. Modelling guidance and simulation troubleshooting for graduate students.</li>
       <li><strong>Aug - Nov 2024</strong> TA, <mark class="journey-highlight journey-highlight--teaching">BPS5112 Green Building Integration and Evaluation Studio</mark>, NUS</li>
     </ul>
   </article>

@@ -6,6 +6,7 @@ permalink: /
 {% comment %}
   Newspaper home page. All text, links and picture names come from
   _data/newspaper.yml (and _data/places.yml for the travel map).
+  The "Latest" items on the front page come from _news/.
 {% endcomment %}
 {% assign paper = site.data.newspaper %}
 {% assign img = '/assets/img/newspaper/' %}
@@ -56,14 +57,36 @@ permalink: /
                 </div>
               </article>
 
-              <figure>
-                <div class="photo">
-                  <img fetchpriority="high" src="{{ img | append: front.photo.image | relative_url }}" alt="{{ front.photo.alt | escape }}">
+              <div>
+                <figure>
+                  <div class="photo">
+                    <img fetchpriority="high" src="{{ img | append: front.photo.image | relative_url }}" alt="{{ front.photo.alt | escape }}">
+                  </div>
+                  <figcaption class="caption">{{ front.photo.caption | escape }}</figcaption>
+                </figure>
+                <div class="wanted">
+                  <b>{{ front.wanted.title | escape }}</b>
+                  <p>{{ front.wanted.text | escape }}</p>
+                  <a href="mailto:{{ paper.email }}" data-copy-email="{{ paper.email }}">{{ front.wanted.button | escape }}</a>
+                  <p class="wanted__address" data-email-display>{{ paper.email }}</p>
                 </div>
-                <figcaption class="caption">{{ front.photo.caption | escape }}</figcaption>
-              </figure>
+              </div>
 
               <aside>
+                <div class="kicker">{{ front.latest_kicker | escape }}</div>
+                {% assign latest = site.news | where_exp: "item", "item.headline" | sort: "date" | reverse %}
+                {% for item in latest limit: front.latest_count %}
+                  <div class="brief">
+                    <b>{{ item.date_display | escape }}</b>
+                    <h3>
+                      {% if item.headline_url %}
+                        <a href="{{ item.headline_url | escape }}" target="_blank" rel="noopener">{{ item.headline | escape }}</a>
+                      {% else %}
+                        {{ item.headline | escape }}
+                      {% endif %}
+                    </h3>
+                  </div>
+                {% endfor %}
                 <div class="kicker">{{ front.now_kicker | escape }}</div>
                 {% for item in front.now %}
                   <div class="brief">
@@ -72,12 +95,6 @@ permalink: /
                     <p>{{ item.text | escape }}</p>
                   </div>
                 {% endfor %}
-                <div class="wanted">
-                  <b>{{ front.wanted.title | escape }}</b>
-                  <p>{{ front.wanted.text | escape }}</p>
-                  <a href="mailto:{{ paper.email }}" data-copy-email="{{ paper.email }}">{{ front.wanted.button | escape }}</a>
-                  <p class="wanted__address" data-email-display>{{ paper.email }}</p>
-                </div>
               </aside>
             </div>
 
