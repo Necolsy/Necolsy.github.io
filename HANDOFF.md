@@ -15,6 +15,7 @@ The home page (`/`) is a newspaper: a rack of folded papers at the top, and the 
 | What | Where |
 | --- | --- |
 | All text, links and picture names | `_data/newspaper.yml` |
+| "Latest" items on the front page | newest entries in `_news/` that have a `headline` |
 | Travel-map markers (shared with the Interests page) | `_data/places.yml` |
 | Markup | `_pages/newspaper.html` |
 | Document shell (head, fonts, metadata) | `_layouts/newspaper.liquid` |
@@ -36,12 +37,12 @@ To change wording, a link, a date or a picture on the home page, edit `_data/new
 - `_pages/journey.md` — Academic Journey timeline.
 - `_pages/interests.md` — Travel, gaming, modelling, and photography page.
 - `_bibliography/papers.bib` — Publication metadata, selected/co-authored grouping, links, and image previews.
-- `_news/` — News entries.
+- `_news/` — News entries. `headline` (short) puts an entry under "Latest" on the home page; `headline_url` makes it a link.
 - `assets/css/main.scss` — Site-wide visual treatment, backgrounds, typography, navigation, cards, maps, and responsive styles.
 - `assets/js/about-motion.js` — About-page reveal, tilt, and motion effects.
 - `assets/js/zoom.js` — Full-screen, opaque publication-image preview.
 - `assets/img/` — Personal images, institutional marks, and visual assets.
-- `assets/img/publication_preview/` — High-resolution publication figures.
+- `assets/img/publication_preview/` — High-resolution publication figures. The folder is in `.gitignore` because of the theme's sample images, so add a new figure with `git add -f <file>`.
 - `.github/workflows/deploy.yml` — GitHub Pages build and deployment workflow. Ruby is pinned to the 3.3 series (the runner image no longer provides individual patch releases).
 - `_config.yml` — Site identity, navigation/theme behaviour, Jekyll options, and the public URL.
 

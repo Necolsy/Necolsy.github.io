@@ -353,6 +353,7 @@ h2 em {
 
 .paper:focus-visible,
 .sheet__links a:focus-visible,
+.brief a:focus-visible,
 .clipping:focus-visible {
   outline: 2px solid var(--red);
   outline-offset: 3px;
@@ -410,9 +411,23 @@ h2 em {
   font-size: 21px;
 }
 
+.brief h3 a {
+  text-decoration: underline 1px var(--red);
+  text-underline-offset: 3px;
+}
+
+.brief h3 a:hover {
+  color: var(--red);
+}
+
 .brief p {
   font-size: 14.5px;
   line-height: 1.45;
+}
+
+/* A second list in the same column. */
+.brief + .kicker {
+  margin-top: 20px;
 }
 
 .wanted {

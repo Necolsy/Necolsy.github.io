@@ -3,6 +3,9 @@
 #
 # Links: use `url` for a page on this site (e.g. /journey/) and `href` for an external address.
 # Pictures: file names are looked up in assets/img/newspaper/.
+#
+# The "Latest" items on the front page are not written here: they are the newest
+# entries in _news/ that have a `headline` (and, optionally, a `headline_url`).
 
 meta:
   title: "Subin Lin · Making sense of air, data, and cities"
@@ -113,6 +116,8 @@ front:
     image: subin-lin-beach.jpg
     alt: Subin Lin overlooking the coast
     caption: Curious by nature. Across disciplines and borders.
+  latest_kicker: Latest
+  latest_count: 3
   now_kicker: Now
   now:
     - tag: "A*STAR"
@@ -121,9 +126,6 @@ front:
     - tag: "NUS–SIA"
       title: Designing local airflow.
       text: Comparing aircraft-cabin air-terminal designs using CFD, with prototyping and experimental validation.
-    - tag: Teaching
-      title: Sharing what I learn.
-      text: Teaching Assistant for BPS5234A CFD Applications in the Built Environment.
   wanted:
     title: WANTED
     text: "Postdoctoral, research scientist, and R&D opportunities."
@@ -160,6 +162,10 @@ themes:
 # -------------------------------------------------------------- C1 Publications
 # The complete list lives in _bibliography/papers.bib; these six are the ones shown as clippings.
 clippings:
+  - image: porosity-bae.jpg
+    venue: "Building and Environment · 2027"
+    title: Does building porosity consistently improve street canyon ventilation? A wind tunnel validated CFD assessment
+    doi: 10.1016/j.buildenv.2026.115685
   - image: porosity-tradeoffs.jpg
     venue: "J. Wind Eng. Ind. Aerodyn. · 2026"
     title: "Design trade-offs in building porosity: a parametric analysis of vertical placement and geometry for urban ventilation"
@@ -172,10 +178,6 @@ clippings:
     venue: "Scientific Data · 2023"
     title: District-scale surface temperatures generated from high-resolution longitudinal thermal infrared images
     doi: 10.1038/s41597-023-02749-0
-  - image: porosity-iaqvec.jpg
-    venue: "IAQVEC · E3S Web of Conferences · 2026"
-    title: Aerodynamic response and ventilation enhancement in urban street canyons through building porosity
-    doi: 10.1051/e3sconf/202671610003
   - image: pillm.jpg
     venue: NeurIPS 2025 Workshop on UrbanAI
     title: Physics-Informed Large Language Models for HVAC Anomaly Detection with Autonomous Rule Generation
@@ -212,7 +214,7 @@ stations:
   - name: NUS
     detail: "PhD · Built Environment"
     logo: nus-crest.png
-    work: "Wind tunnel + CFD; physics-informed AI; NUS–Singapore Airlines collaboration."
+    work: "Wind tunnel + CFD; physics-informed AI; NUS–Singapore Airlines collaboration. Oral examination passed in December 2026."
     place: Singapore
     note: "A*STAR Merit Award (SINGA)"
     dates: "Jan 2023 – Jan 2027"
