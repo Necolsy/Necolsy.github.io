@@ -149,7 +149,7 @@ collections:
   news:
     defaults:
       layout: post
-    output: true
+    output: false # items are only shown in lists, so they get no page of their own
   projects:
     output: true
   teachings:
