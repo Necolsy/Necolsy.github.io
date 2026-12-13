@@ -38,6 +38,7 @@ To change wording, a link, a date or a picture on the home page, edit `_data/new
 - `_pages/interests.md` — Travel, gaming, modelling, and photography page.
 - `_bibliography/papers.bib` — Publication metadata, selected/co-authored grouping, links, and image previews.
 - `_news/` — News entries. `headline` (short) puts an entry under "Latest" on the home page; `headline_url` makes it a link.
+- `assets/pdf/subin-lin-cv.pdf` — The CV. Replace the file under the same name: the home page, the classic page and the site search all link to it.
 - `assets/css/main.scss` — Site-wide visual treatment, backgrounds, typography, navigation, cards, maps, and responsive styles.
 - `assets/js/about-motion.js` — About-page reveal, tilt, and motion effects.
 - `assets/js/zoom.js` — Full-screen, opaque publication-image preview.
