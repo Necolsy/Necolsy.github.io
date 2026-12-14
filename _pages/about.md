@@ -49,7 +49,7 @@ latest_posts:
   </div>
   <div class="now-grid">
     <article class="now-card"><span>NOW / A*STAR</span><h3>Tracing pollutants.</h3><p>Since September 2026, my research internship has focused on pollutant dispersion, source identification, and concentration forecasting with computational and statistical methods.</p></article>
-    <article class="now-card"><span>RESEARCH / NUS–SIA</span><h3>Designing local airflow.</h3><p>Comparing aircraft-cabin air-terminal designs using CFD, with prototyping and experimental validation work in the NUS–Singapore Airlines collaboration.</p></article>
+    <article class="now-card"><span>COMPLETED 2026 / NUS–SIA</span><h3>Designing local airflow.</h3><p>From March 2025 to November 2026, I compared aircraft-cabin air-terminal designs using CFD, with prototyping and experimental validation work in the NUS–Singapore Airlines collaboration.</p></article>
     <article class="now-card"><span>TEACHING / 2026</span><h3>Sharing what I learn.</h3><p>Teaching Assistant for BPS5234A CFD Applications in the Built Environment at NUS and for the BCA Academy certification course on CFD modelling.</p></article>
   </div>
 </section>

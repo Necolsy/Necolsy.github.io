@@ -118,14 +118,14 @@ front:
     caption: Curious by nature. Across disciplines and borders.
   latest_kicker: Latest
   latest_count: 3
-  now_kicker: Now
+  now_kicker: Now & recent
   now:
     - tag: "A*STAR"
       title: Tracing pollutants.
       text: Research internship since September 2026 on pollutant dispersion, source identification, and concentration forecasting.
-    - tag: "NUS–SIA"
+    - tag: "NUS–SIA · Completed 2026"
       title: Designing local airflow.
-      text: Comparing aircraft-cabin air-terminal designs using CFD, with prototyping and experimental validation.
+      text: Compared aircraft-cabin air-terminal designs using CFD, with prototyping and experimental validation.
   wanted:
     title: WANTED
     text: "Postdoctoral, research scientist, and R&D opportunities."
