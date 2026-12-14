@@ -76,7 +76,7 @@ nav_order: 2
       <p class="journey-degree">PhD Candidate in Built Environment &middot; oral examination passed in December 2026</p>
       <p class="journey-location">Singapore</p>
       <p>Researching urban ventilation, wind-tunnel-validated CFD, building porosity, and physics-informed AI for healthier cities. Built practical CFD foundations by conducting wind-tunnel experiments, running RANS and LES simulations, and carrying out detailed model validation.</p>
-      <p>In the <strong>NUS–Singapore Airlines collaboration</strong>, I compare aircraft-cabin air-terminal designs using CFD and support prototyping and experimental validation. I also develop physics-informed approaches to HVAC diagnostics and building-energy forecasting.</p>
+      <p>In the <strong>NUS–Singapore Airlines collaboration</strong>, I compared aircraft-cabin air-terminal designs using CFD and supported prototyping and experimental validation. I also develop physics-informed approaches to HVAC diagnostics and building-energy forecasting.</p>
       <div class="journey-tags"><span>Full scholarship</span><span>Wind tunnel + CFD</span><span>Physics-informed AI</span></div>
     </div>
   </article>
