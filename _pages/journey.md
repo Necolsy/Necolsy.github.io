@@ -108,7 +108,7 @@ nav_order: 2
   <article class="journey-mini-card">
     <p class="journey-kicker">TEACHING</p>
     <ul>
-      <li><strong>Jun &amp; Nov 2026</strong> TA, <mark class="journey-highlight journey-highlight--teaching">BCA-GMAAP Certification Course on CFD Modelling for Natural Ventilated Buildings</mark>, BCA Academy</li>
+      <li><strong>Jun &amp; Nov 2026</strong> Co-instructor, <mark class="journey-highlight journey-highlight--teaching">BCA-GMAAP Certification Course on CFD Modelling for Natural Ventilated Buildings</mark>, BCA Academy</li>
       <li><strong>Aug - Nov 2026</strong> TA, <mark class="journey-highlight journey-highlight--teaching">BPS5234A CFD Applications in the Built Environment</mark>, NUS. Modelling guidance and simulation troubleshooting for graduate students.</li>
       <li><strong>Aug - Nov 2024</strong> TA, <mark class="journey-highlight journey-highlight--teaching">BPS5112 Green Building Integration and Evaluation Studio</mark>, NUS</li>
     </ul>

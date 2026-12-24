@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-Attended **COBEE 2025** - the 6th International Conference on Building Energy and Environment - in Eindhoven, the Netherlands.
+Presented **The role of building porosity in enhancing passive ventilation in high-density urban street canyons** at **COBEE 2025** in Eindhoven, the Netherlands.

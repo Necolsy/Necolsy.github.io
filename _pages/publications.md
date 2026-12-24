@@ -9,6 +9,8 @@ nav_order: 1
 
 <!-- _pages/publications.md -->
 
+[Google Scholar](https://scholar.google.com/citations?user=tbNGYBQAAAAJ&hl=en), December 2026: **280+** citations, **h-index 7**, **i10-index 6**
+
 <!-- Bibsearch Feature -->
 
 {% include bib_search.liquid %}

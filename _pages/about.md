@@ -42,7 +42,7 @@ latest_posts:
 <section class="portfolio-section bio-section" aria-labelledby="bio-heading">
   <div class="section-heading"><span class="section-index">01 / SHORT BIO</span><h2 id="bio-heading">A researcher who<br><em>crosses boundaries.</em></h2></div>
   <div class="bio-content">
-    <p class="lead-copy">I am a PhD candidate in the Department of the Built Environment at the <strong>National University of Singapore</strong>, working at the intersection of environmental fluid mechanics, experiments, and data-driven modelling.</p>
+    <p class="lead-copy">I am a PhD candidate in the Department of the Built Environment at the <strong>National University of Singapore</strong>, and I passed my oral examination in December 2026. I work at the intersection of environmental fluid mechanics, experiments, and data-driven modelling.</p>
     <p>My doctoral research asks how building geometry and porosity shape street-canyon ventilation. I designed and conducted <strong>pressure-tap wind-tunnel experiments</strong> and use RANS/LES simulations to examine pedestrian wind, air exchange, and model fidelity.</p>
     <p>My route here began with civil and environmental engineering at the <strong>Technion</strong>, followed by an MSc at <strong>KAIST</strong> combining water-treatment experiments, operational data, and machine learning. I developed graph-attention and recurrent models for dosage and turbidity prediction, leading to first-author papers in <strong>Water Research</strong> and the <strong>Journal of Water Process Engineering</strong>.</p>
     <p>At the <strong>Berkeley Education Alliance for Research in Singapore</strong>, I worked on infrared-camera data collection, image preprocessing, and urban thermal analytics. That work contributed to a first-author dataset publication in <strong>Scientific Data</strong>.</p>
@@ -50,7 +50,7 @@ latest_posts:
   <div class="now-grid">
     <article class="now-card"><span>NOW / A*STAR</span><h3>Tracing pollutants.</h3><p>Since September 2026, my research internship has focused on pollutant dispersion, source identification, and concentration forecasting with computational and statistical methods.</p></article>
     <article class="now-card"><span>COMPLETED 2026 / NUS–SIA</span><h3>Designing local airflow.</h3><p>From March 2025 to November 2026, I compared aircraft-cabin air-terminal designs using CFD, with prototyping and experimental validation work in the NUS–Singapore Airlines collaboration.</p></article>
-    <article class="now-card"><span>TEACHING / 2026</span><h3>Sharing what I learn.</h3><p>Teaching Assistant for BPS5234A CFD Applications in the Built Environment at NUS and for the BCA Academy certification course on CFD modelling.</p></article>
+    <article class="now-card"><span>TEACHING / 2026</span><h3>Sharing what I learn.</h3><p>Co-instructor on the BCA Academy certification course on CFD modelling, and Teaching Assistant for BPS5234A CFD Applications in the Built Environment at NUS.</p></article>
   </div>
 </section>
 
@@ -76,7 +76,7 @@ latest_posts:
 <section class="portfolio-section recognition-section" aria-labelledby="recognition-heading">
   <div class="section-heading"><span class="section-index">03 / RECOGNITION</span><h2 id="recognition-heading">Built on curiosity.<br><em>Backed by commitment.</em></h2></div>
   <div class="recognition-layout">
-    <div class="recognition-feature"><span class="large-number">03</span><h3>Stages of study.<br>Three countries.<br>Full scholarships.</h3><p>My BSc, MSc, and ongoing PhD education has been supported by full scholarships, allowing me to build an independent path through Israel, South Korea, and Singapore.</p><a href="{{ '/journey/' | relative_url }}" class="text-link">Follow my academic journey</a></div>
+    <div class="recognition-feature"><span class="large-number">03</span><h3>Stages of study.<br>Three countries.<br>Full scholarships.</h3><p>My BSc, MSc, and PhD were each supported by a full scholarship, allowing me to build an independent path through Israel, South Korea, and Singapore.</p><a href="{{ '/journey/' | relative_url }}" class="text-link">Follow my academic journey</a></div>
     <div class="recognition-list">
       <article><span>2026</span><div><h3>IAQVEC Fellowship</h3><p>Participation support for IAQVEC 2026.</p></div></article>
       <article><span>2022</span><div><h3>A*STAR Merit Award · SINGA</h3><p>Doctoral scholarship support at NUS.</p></div></article>
