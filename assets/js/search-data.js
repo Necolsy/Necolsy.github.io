@@ -30,8 +30,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/interests/";
           },
-        },{id: "news-attended-cobee-2025-the-6th-international-conference-on-building-energy-and-environment-in-eindhoven-the-netherlands",
-          title: 'Attended COBEE 2025 - the 6th International Conference on Building Energy and Environment...',
+        },{id: "news-presented-the-role-of-building-porosity-in-enhancing-passive-ventilation-in-high-density-urban-street-canyons-at-cobee-2025-in-eindhoven-the-netherlands",
+          title: 'Presented The role of building porosity in enhancing passive ventilation in high-density urban...',
           description: "",
           section: "News",},{id: "news-physics-informed-large-language-models-for-hvac-anomaly-detection-with-autonomous-rule-generation-was-selected-as-an-oral-contribution-at-the-neurips-2025-urbanai-workshop",
           title: 'Physics-Informed Large Language Models for HVAC Anomaly Detection with Autonomous Rule Generation was...',
@@ -57,8 +57,8 @@ ninja.data = [{
           section: "News",},{id: "news-attended-asim-2026-the-6th-asia-conference-of-ibpsa-in-singapore-our-paper-impact-of-building-porosity-on-street-canyon-airflow-and-pedestrian-wind-availability-is-in-the-conference-proceedings",
           title: 'Attended ASim 2026 - the 6th Asia Conference of IBPSA - in Singapore....',
           description: "",
-          section: "News",},{id: "news-served-as-a-teaching-assistant-at-bca-academy-for-the-certification-course-on-cfd-modelling-for-natural-ventilated-buildings-8th-run-26-27-amp-amp-30-nov-guiding-participants-through-the-cfd-software-and-answering-their-modelling-questions",
-          title: 'Served as a Teaching Assistant at BCA Academy for the Certification Course on...',
+          section: "News",},{id: "news-co-instructor-at-bca-academy-for-the-certification-course-on-cfd-modelling-for-natural-ventilated-buildings-8th-run-26-27-amp-amp-30-nov-guiding-participants-through-the-cfd-software-and-answering-their-modelling-questions",
+          title: 'Co-instructor at BCA Academy for the Certification Course on CFD Modelling for Natural...',
           description: "",
           section: "News",},{id: "news-published-does-building-porosity-consistently-improve-street-canyon-ventilation-a-wind-tunnel-validated-cfd-assessment-in-building-and-environment",
           title: 'Published Does building porosity consistently improve street canyon ventilation? A wind tunnel validated...',
