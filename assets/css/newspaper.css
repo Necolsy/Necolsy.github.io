@@ -142,8 +142,10 @@ a {
   letter-spacing: 0.14em;
 }
 
+/* The right padding keeps the text clear of the next paper, which overlaps this one. */
 .paper__teaser {
   display: block;
+  padding-right: 18px;
   font: italic 400 14px/1.25 var(--serif);
 }
 
@@ -794,6 +796,10 @@ h2 em {
   .paper__name {
     font-size: 17px;
     white-space: normal;
+  }
+
+  .paper__teaser {
+    padding-right: 0;
   }
 
   /* Multi-column layouts stack. */
