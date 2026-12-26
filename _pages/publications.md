@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: Experiments, computational fluid dynamics, and AI for environmental systems — with a detour into games and human experience.
+description: Experiments, computational fluid dynamics, and AI for environmental systems, with a detour into games and human experience.
 nav: true
 nav_order: 1
 ---

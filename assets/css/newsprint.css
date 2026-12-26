@@ -55,13 +55,20 @@ body.newsprint #navbar .nav-link:hover {
   color: var(--np-red) !important;
   border-bottom-color: var(--np-red) !important;
 }
-body.newsprint .progress-container,
-body.newsprint .progress-bar {
-  background: none !important;
-  box-shadow: none !important;
+/* reading progress along the top edge */
+body.newsprint #progress {
+  color: var(--np-red);
 }
-body.newsprint .progress-bar {
-  background: var(--np-red) !important;
+body.newsprint #progress::-webkit-progress-value {
+  background: var(--np-red);
+}
+body.newsprint #progress::-moz-progress-bar {
+  background: var(--np-red);
+}
+
+/* ---------- search ---------- */
+body.newsprint ninja-keys {
+  --ninja-accent-color: var(--np-red);
 }
 
 /* ---------- the sheet ---------- */
@@ -355,11 +362,12 @@ body.newsprint .journey-mini-card + .journey-mini-card {
   border-left: 1px solid var(--np-rule) !important;
   padding-left: 26px !important;
 }
+/* names of awards and courses: bold only, because an underline means a link */
 body.newsprint .journey-highlight {
   background: none !important;
+  color: inherit;
   padding: 0 !important;
   font-weight: 700 !important;
-  border-bottom: 1px solid var(--np-red) !important;
 }
 
 /* ---------- interests ---------- */
@@ -374,6 +382,17 @@ body.newsprint .world-map {
 }
 body.newsprint .world-map::after {
   display: none !important;
+}
+/* same grey land and red dots as the map on the home page */
+body.newsprint .world-map__base {
+  filter: grayscale(1) contrast(1.6) brightness(0.8);
+}
+body.newsprint > [role="main"] .world-marker {
+  border: 2px solid #fff;
+  border-radius: 50% !important;
+  background: var(--np-red);
+  box-shadow: 0 0 0 1px var(--np-red) !important;
+  animation: none;
 }
 body.newsprint .world-map__legend {
   background: var(--np-news) !important;
@@ -390,6 +409,17 @@ body.newsprint .interest-card {
 }
 body.newsprint .interest-card h2 {
   font-size: 28px !important;
+}
+/* two text stories on the left, the photo story beside them */
+@media (min-width: 641px) {
+  body.newsprint .interest-card--play,
+  body.newsprint .interest-card--next {
+    grid-column: 1 / span 7;
+  }
+  body.newsprint .interest-card--lens {
+    grid-column: 8 / span 5;
+    grid-row: 1 / span 2;
+  }
 }
 body.newsprint .interest-card__body {
   padding: 14px 0 0 !important;

@@ -1,7 +1,7 @@
 ---
 layout: post
 date: 2026-06-15
-date_display: 15-18 Jun 2026
+date_display: 15–18 Jun 2026
 inline: true
 related_posts: false
 ---

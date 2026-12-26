@@ -135,15 +135,11 @@ a {
   display: block;
   margin-bottom: 6px;
   padding-bottom: 4px;
-  overflow: hidden;
   border-bottom: 2px solid var(--rule);
   color: var(--red);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  text-overflow: ellipsis;
 }
 
 .paper__teaser {
@@ -784,7 +780,9 @@ h2 em {
   }
 
   .paper {
+    display: flex;
     flex: 0 0 46%;
+    flex-direction: column;
     margin: 0;
     padding-bottom: 12px;
     transform: none;
@@ -797,10 +795,6 @@ h2 em {
   .paper__name {
     font-size: 17px;
     white-space: normal;
-  }
-
-  .paper__title {
-    display: none;
   }
 
   /* Multi-column layouts stack. */

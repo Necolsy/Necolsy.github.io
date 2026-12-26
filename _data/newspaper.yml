@@ -230,7 +230,7 @@ stations:
 # The map markers come from _data/places.yml, shared with the Interests page.
 supplement:
   map_alt: World map of places visited
-  map_caption: Nineteen places so far. Hover a dot to see where.
+  map_caption: Nineteen places so far. Hover over or tap a dot to see where.
   photo:
     image: subin-lin-paradise.jpg
     alt: Subin Lin travelling

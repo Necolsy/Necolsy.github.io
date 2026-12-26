@@ -19,7 +19,7 @@ permalink: /
     {% for section in paper.sections %}
       <button class="paper{% if forloop.first %} is-open{% endif %}" type="button" data-section="{{ section.id }}">
         <b class="paper__name">{{ section.name | escape }}</b>
-        <small class="paper__code">{{ section.code }}<span class="paper__title"> &middot; {{ paper.masthead | escape }}</span></small>
+        <small class="paper__code">{{ section.code }}</small>
         <span class="paper__teaser">{{ section.teaser | escape }}</span>
       </button>
     {% endfor %}

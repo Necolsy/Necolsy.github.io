@@ -80,7 +80,8 @@ ninja.data = [
   {%- endif -%}
   {%- for collection in site.collections -%}
     {%- if collection.label != 'posts' -%}
-      {%- for item in collection.docs -%}
+      {%- assign items = collection.docs | reverse -%}
+      {%- for item in items -%}
         {
           {%- if item.inline -%}
             {%- assign title = item.content | newline_to_br | replace: "<br />", " " | replace: "<br/>", " " | strip_html | strip_newlines | escape | strip -%}
@@ -91,11 +92,15 @@ ninja.data = [
           title: '{{ title | escape | emojify | truncatewords: 13 }}',
           description: "{{ item.description | strip_html | strip_newlines | escape | strip }}",
           section: "{{ collection.label | capitalize }}",
-          {%- unless item.inline -%}
-            handler: () => {
-              window.location.href = "{{ item.url | relative_url }}";
-            },
-          {%- endunless -%}
+          {%- comment -%} Inline items have no page of their own, so they open the list, e.g. /news/. {%- endcomment -%}
+          {%- if item.inline -%}
+            {%- assign item_url = collection.label | prepend: '/' | append: '/' -%}
+          {%- else -%}
+            {%- assign item_url = item.url -%}
+          {%- endif -%}
+          handler: () => {
+            window.location.href = "{{ item_url | relative_url }}";
+          },
         },
       {%- endfor -%}
     {%- endif -%}
@@ -133,7 +138,7 @@ ninja.data = [
           {%- capture social_url %}"https://discord.com/users/{{ social[1] }}"{% endcapture -%}
         {%- when "email" -%}
           {%- assign social_id = "social-email" -%}
-          {%- assign social_title = "email" -%}
+          {%- assign social_title = "Email" -%}
           {%- capture social_url %}"mailto:{{ social[1] | encode_email }}"{% endcapture -%}
         {%- when "facebook_id" -%}
           {%- assign social_id = "social-facebook" -%}

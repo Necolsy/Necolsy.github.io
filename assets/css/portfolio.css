@@ -104,7 +104,7 @@ body.portfolio-2026::before { opacity: .16; background-size: 64px 64px; }
 .personality-grid article > span { color: #526b71; font-size: .85rem; }
 .personality-grid h3 { font-size: 1.4rem; margin: 20px 0 18px; }
 .personality-grid p { font-size: 1rem; color: var(--muted); }
-.portfolio-2026 .beyond-link { position: relative; display: flex; flex-direction: column; align-items: flex-start; padding: 34px; margin-top: 36px; background: linear-gradient(90deg,#163f43f5 20%,#163f4380), url('../img/subin-lin-paradise.png') center 48%/cover; color: white; border-radius: 20px; overflow: hidden; transition: box-shadow .3s; }
+.portfolio-2026 .beyond-link { position: relative; display: flex; flex-direction: column; align-items: flex-start; padding: 34px; margin-top: 36px; background: linear-gradient(90deg,#163f43f5 20%,#163f4380), url('../img/newspaper/subin-lin-paradise.jpg') center 48%/cover; color: white; border-radius: 20px; overflow: hidden; transition: box-shadow .3s; }
 .beyond-link > span:first-child { color: #c9eece; font-size: 11px; letter-spacing: .15em; }
 .beyond-link > strong { font-family: "Space Grotesk",sans-serif; font-size: clamp(1.5rem,3vw,2.5rem); letter-spacing: -.04em; line-height: 1.2; margin: 20px 0 24px; }
 .beyond-link > span:last-child { font-size: 14px; }
