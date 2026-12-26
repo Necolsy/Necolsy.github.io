@@ -371,6 +371,11 @@ body.newsprint .journey-highlight {
 }
 
 /* ---------- interests ---------- */
+/* overflow stays visible so that place names near the map edge are readable on phones */
+body.newsprint .travel-route,
+body.newsprint .world-map {
+  overflow: visible;
+}
 body.newsprint .travel-route {
   padding: 0 0 26px !important;
   margin-bottom: 26px !important;
@@ -475,6 +480,13 @@ body.newsprint > footer a {
   color: var(--np-ink) !important;
 }
 
+@media (max-width: 640px) {
+  /* bottom left, where it covers no dots */
+  body.newsprint .world-map__legend {
+    right: auto;
+    left: 8px;
+  }
+}
 @media (max-width: 900px) {
   body.newsprint > [role="main"] {
     padding: 20px 18px 34px !important;

@@ -679,7 +679,6 @@ h2 em {
 .travel-map {
   position: relative;
   aspect-ratio: 2 / 1;
-  overflow: hidden;
   border: 1px solid var(--rule);
   background: #fff;
 }
